@@ -1,0 +1,29 @@
+.navigation {
+  background-color: #1976D2;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.nav-title {
+  margin: 0;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.nav-title:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .nav-title {
+    font-size: 1.2rem;
+  }
+}

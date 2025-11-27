@@ -1,0 +1,127 @@
+.ranking-board {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ranking-title {
+  font-size: 1.25rem;
+  margin: 0 0 1rem 0;
+  color: #212121;
+  border-bottom: 2px solid #1976D2;
+  padding-bottom: 0.5rem;
+}
+
+.ranking-positive .ranking-title {
+  border-color: #4CAF50;
+}
+
+.ranking-negative .ranking-title {
+  border-color: #F44336;
+}
+
+.ranking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ranking-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  border-radius: 6px;
+  background: #F5F5F5;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ranking-item:hover {
+  background: #E3F2FD;
+  transform: translateX(4px);
+}
+
+.ranking-item:focus {
+  outline: 2px solid #1976D2;
+  outline-offset: 2px;
+}
+
+.ranking-rank {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1976D2;
+  min-width: 40px;
+  text-align: center;
+}
+
+.ranking-positive .ranking-item:nth-child(1) .ranking-rank,
+.ranking-positive .ranking-item:nth-child(2) .ranking-rank,
+.ranking-positive .ranking-item:nth-child(3) .ranking-rank {
+  color: #4CAF50;
+}
+
+.ranking-negative .ranking-item:nth-child(1) .ranking-rank,
+.ranking-negative .ranking-item:nth-child(2) .ranking-rank,
+.ranking-negative .ranking-item:nth-child(3) .ranking-rank {
+  color: #F44336;
+}
+
+.ranking-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ranking-stock {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.ranking-code {
+  font-weight: 600;
+  color: #1976D2;
+}
+
+.ranking-name {
+  color: #212121;
+}
+
+.ranking-score {
+  font-size: 0.875rem;
+  color: #757575;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .ranking-board {
+    padding: 1rem;
+  }
+
+  .ranking-title {
+    font-size: 1.1rem;
+  }
+
+  .ranking-item {
+    padding: 0.5rem;
+  }
+
+  .ranking-rank {
+    font-size: 1.25rem;
+    min-width: 30px;
+  }
+
+  .ranking-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .ranking-stock {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}
